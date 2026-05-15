@@ -1,0 +1,17 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=M+PLUS+U:wght@100..900&display=swap');
+
+*{
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+#container{
+    margin: 10px;
+    width: auto;
+}
+.color-green{
+    color: aqua;
+}
